@@ -1,0 +1,5 @@
+{
+  "url": "https://data.cdc.gov/resource/vh55-3he6.csv?$limit=2000000&$order=:id",
+  "sha256": "b7715de0998902f27b4c88ff4d9df934115a4218a5aef92118a12996089994dd",
+  "note": "sha256 of the uncompressed CSV"
+}
