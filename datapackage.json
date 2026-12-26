@@ -1,7 +1,7 @@
 {
   "name": "us-flu-vaccination",
   "title": "US Flu Vaccination Coverage by Season, State and Age since 2009",
-  "description": "Fewer Americans get a flu shot than before COVID: 44% of people aged 6 months and over were vaccinated in the 2024-25 and 2025-26 seasons, against 52% in 2019-20; among children it fell from 64% in 2019-20 to 51% in 2025-26. End-of-season flu vaccination coverage for the US, HHS regions and states, by age group and race and ethnicity, every season since 2009-10, plus national coverage month by month, from CDC's FluVaxView.",
+  "description": "Flu vaccination in the US has fallen from its peak: 44% of people aged 6 months and over were vaccinated in the 2024-25 and 2025-26 seasons, against 52% in 2019-20 and 2020-21; among children it fell from 64% in 2019-20 to 51% in 2025-26. End-of-season flu vaccination coverage for the US, HHS regions and states, by age group and race and ethnicity, every season since 2009-10, plus national coverage month by month, from CDC's FluVaxView.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -191,7 +191,7 @@
   "views": [
     {
       "name": "coverage-by-season",
-      "title": "Fewer Americans get a flu shot than before COVID: 44% in 2025-26, against 52% in 2019-20",
+      "title": "US flu vaccination has fallen from 52% in 2020-21 to 44% in 2025-26",
       "description": "Percent of people vaccinated against flu by the end of each season: everyone 6 months and over (black), adults 65 and over (grey, top) and children 6 months to 17 (orange), 2009-10 to 2025-26.",
       "resourceName": "end-of-season",
       "specType": "plot",
