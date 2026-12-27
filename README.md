@@ -2,7 +2,7 @@ Flu vaccination in the US has fallen from its peak around the start of COVID. 44
 
 ## What stands out
 
-- **Coverage peaked in 2020-21 and has fallen back.** 41% of everyone 6 months and over were vaccinated in 2009-10, 52% in 2020-21, 47% in 2023-24 and 44% in 2024-25 and 2025-26. That is below most of the 2010s (45% to 49%), but not all: it was 42% in 2017-18, before COVID.
+- **Coverage peaked in 2020-21 and has fallen back.** 41% of everyone 6 months and over were vaccinated in 2009-10, 52% in 2020-21, 47% in 2023-24 and 44% in 2024-25 and 2025-26. That is below most of the 2010s (45% to 49%), but not all: it was 43% in 2010-11, 42% in 2011-12 and 42% in 2017-18, before COVID.
 - **Children's coverage is back to 2010-11 levels.** 64% of children were vaccinated in 2019-20 and 51% in 2025-26; 50% in 2024-25 was the lowest since 2009-10 (44%).
 - **Older adults too.** 75% of people 65 and over were vaccinated in 2020-21 and 64% in 2025-26.
 - **States differ widely.** In 2025-26 coverage ranged from 32% in Idaho, 34% in Wyoming and 35% in Florida to 56% in DC, 57% in Vermont and 60% in Massachusetts.
